@@ -11,6 +11,10 @@ TRANG = [ # thư mục, tệp nguồn, tệp đích, tiêu đề, tệp dùng ch
  ('noi-suy','runge','runge','Hiện tượng Runge',['da-thuc']),
  ('noi-suy','spline','spline','Spline bậc ba',['da-thuc']),
  ('noi-suy','binh-phuong','binh-phuong','Phương pháp bình phương bé nhất',['da-thuc']),
+ ('dao-ham-tich-phan','dao-ham','dao-ham','Tính gần đúng đạo hàm',[]),
+ ('dao-ham-tich-phan','lam-tron','lam-tron','Sai số khi h nhỏ dần',[]),
+ ('dao-ham-tich-phan','tich-phan','tich-phan','Tính gần đúng tích phân',['vung']),
+ ('dao-ham-tich-phan','gauss','gauss','Công thức Gauss hai điểm',['vung']),
 ]
 for thu_muc, nguon, dich, td, chung in TRANG:
     (R/thu_muc).mkdir(exist_ok=True)
@@ -29,6 +33,9 @@ NGAN = {
  'r1':'noi-suy/runge.html?vd=1','r2':'noi-suy/runge.html?vd=2',
  's1':'noi-suy/spline.html?vd=1','s2':'noi-suy/spline.html?vd=2','s3':'noi-suy/spline.html?vd=2','s4':'noi-suy/spline.html?vd=2','s5':'noi-suy/spline.html?vd=1',
  'b1':'noi-suy/binh-phuong.html?vd=1','b2':'noi-suy/binh-phuong.html?vd=2',
+ 'd1':'dao-ham-tich-phan/dao-ham.html?vd=1','d2':'dao-ham-tich-phan/lam-tron.html?vd=1',
+ 't1':'dao-ham-tich-phan/tich-phan.html?vd=1','t2':'dao-ham-tich-phan/tich-phan.html?vd=2','t3':'dao-ham-tich-phan/tich-phan.html?vd=3',
+ 'q1':'dao-ham-tich-phan/gauss.html?vd=1',
 }
 for ma, dich in NGAN.items():
     (R/ma).mkdir(exist_ok=True)

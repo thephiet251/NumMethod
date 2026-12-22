@@ -6,7 +6,7 @@ const bac1=p=>doc(p).map((s,k)=>({x:p[k][0],e:p[k+1][0],a:p[k][1],b:s,c:0,d:0}))
 const bac2=p=>{let b=doc(p)[0];return doc(p).map((s,k)=>{const h=p[k+1][0]-p[k][0],q={x:p[k][0],e:p[k+1][0],a:p[k][1],b,c:(s-b)/h,d:0};b=2*s-b;return q})};
 const d1=(q,x)=>q.b+2*q.c*(x-q.x)+3*q.d*(x-q.x)**2,d2=(q,x)=>2*q.c+6*q.d*(x-q.x);
 const MB=['','#13713a','#c75b00','#1540c4'];
-chay({ten:['Spline: nối các điểm','Spline: joining the points'],keo:true,zoom:false,coX0:true,nhanTruot:'<i>α</i> = <i>g</i>′(<i>a</i>)',duoi:.36,nhip:2800,ms:(E,D,s)=>E.mien||s%2?1500:500,
+chay({ten:['Spline: nối các điểm','Spline: joining the points'],keo:true,zoom:false,coX0:true,giu:true,nhanTruot:'<i>α</i> = <i>g</i>′(<i>a</i>)',duoi:.36,nhip:2800,ms:(E,D,s)=>E.mien||s%2?1500:500,
 vd:[
 {ten:'Từ bậc 1, bậc 2 đến bậc 3',te:'From degree 1 and 2 to degree 3',p:DL(),v:[-.35,5.35,-1,4.9]},
 {ten:'Spline ràng buộc',te:'Clamped spline',p:DL(),v:[-.35,5.35,-1,4.9],x0:-1,mien:[-6,8],be:3}],

@@ -30,5 +30,8 @@ Mỗi trang là một tệp HTML độc lập, mở được khi không có mạ
 | `s1` | Nối 6 điểm bằng đường bậc 1, bậc 2, bậc 3 (`s5` là mã cũ, mở cùng hình) |
 | `s2` | Spline ràng buộc so với spline tự nhiên (`s3`, `s4` là mã cũ, mở cùng hình) |
 | `b1`, `b2` | Bình phương bé nhất: đường thẳng; so sánh đường thẳng và parabol |
+| `d1`, `d2` | Đạo hàm: tiến, lùi, hướng tâm; sai số khi h nhỏ dần |
+| `t1`, `t2`, `t3` | Tích phân: hình thang; Simpson; điểm giữa |
+| `q1` | Gauss hai điểm |
 
 Ví dụ: https://thephiet251.github.io/NumMethod/n2 (thêm `?lang=en` cho bản tiếng Anh). Không đổi hay xóa mã đã in trên slide.

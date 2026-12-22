@@ -50,7 +50,7 @@ function chay(P){
  const nhin=()=>P.nhin(E,D,s,zoom);
  const dung=()=>{clearInterval(play);play=0;$('tu').textContent=T('▶ Tự chạy','▶ Play')};
  function ve(){const r=$('hinh').getBoundingClientRect();if(r.width<50||r.height<50)return;
-  const g=G=new Ve(r.width,r.height,cur,P.duoi?r.height*P.duoi:0);g.truc();P.ve(g,E,D,s,t);$('hinh').innerHTML=g.xong(document.title)}
+  const g=G=new Ve(r.width,r.height,cur,P.duoi?r.height*P.duoi:0);if(P.truc)P.truc(g);else g.truc();P.ve(g,E,D,s,t);$('hinh').innerHTML=g.xong(document.title)}
  function dong(tien){cancelAnimationFrame(raf);const to=nhin();from=cur||to;t=tien?0:1;const b=performance.now(),ms=matchMedia('(prefers-reduced-motion: reduce)').matches||!cur?0:tien?(P.ms?P.ms(E,D,s):650):350;
   const k=now=>{const u=ms?Math.min(1,Math.max(0,(now-b)/ms)):1,e=u*u*(3-2*u);if(tien)t=e;else t=1;cur=to.map((z,i)=>from[i]+(z-from[i])*e);ve();if(u<1)raf=requestAnimationFrame(k)};
   if(ms)raf=requestAnimationFrame(k);else k(b)}
@@ -72,7 +72,7 @@ function chay(P){
  if($('ph'))$('ph').onclick=()=>{zoom=!zoom;$('ph').setAttribute('aria-pressed',zoom);dong(false)};
  $('nn').onclick=()=>{dung();lang=lang==='en'?'vi':'en';nhan();bang();ve()};
  $('cvd').onchange=e=>{vd=+e.target.value;chonvd();tra();x0=coX0&&E.mien?E.x0:0;cur=null;moi();e.target.blur()};
- if(coX0)$('rx').oninput=e=>{x0=+e.target.value;cur=null;moi()};
+ if(coX0)$('rx').oninput=e=>{x0=+e.target.value;if(P.giu){dung();tinh();bang();cancelAnimationFrame(raf);t=1;cur=nhin();ve()}else{cur=null;moi()}};
  addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const tag=e.target.tagName;if(tag==='SELECT'||(tag==='INPUT'&&e.key.startsWith('Arrow')))return;if(tag==='BUTTON'&&(e.key===' '||e.key==='Enter'))return;
   if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();dung();di(1)}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();dung();di(-1)}
   else if(e.key==='r')$('lai').click();else if(e.key==='z')$('ph')?.click()});
