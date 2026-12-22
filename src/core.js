@@ -42,7 +42,7 @@ function chay(P){
  const coX0=!!P.coX0;
  const kep=v=>Math.min(E.mien[1],Math.max(E.mien[0],v));
  const q0=Q.get('x0');x0=coX0&&E.mien?(q0!==null&&isFinite(+q0)&&q0!==''?kep(+q0):E.x0):0;
- const goc=P.vd.map(e=>e.p&&e.p.map(q=>[...q])),tra=()=>{if(E.p)E.p=goc[vd].map(q=>[...q])};let G=null,keo=-1;
+ const goc=P.vd.map(e=>[e.p,e.q].map(u=>u&&u.map(q=>[...q]))),tra=()=>{const[u,w]=goc[vd];if(u)E.p=u.map(q=>[...q]);if(w)E.q=w.map(q=>[...q])};let tay=-1;let G=null,keo=-1;
  $('app').innerHTML=`<header><h1></h1><a href="../index.html" id="ve"></a><button id="nn"></button></header>
  <main><div id="hinh"></div><aside><div id="ham"><label for="cvd"></label><select id="cvd"></select></div><div id="gt"></div><div id="buoc" aria-live="polite"></div><p id="tb" role="status"></p><table></table></aside></main>
  <div id="dk"><button id="tu" class="chinh"></button><button id="lui"></button><button id="toi"></button><button id="lai"></button><button id="ph" aria-pressed="false"></button>${coX0?'<div id="ox0"><label for="rx"><span class="m">'+(P.nhanTruot||X(0))+'</span></label><input id="rx" type="range"><output></output></div>':''}</div>`;
@@ -77,10 +77,10 @@ function chay(P){
   if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();dung();di(1)}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();dung();di(-1)}
   else if(e.key==='r')$('lai').click();else if(e.key==='z')$('ph')?.click()});
  if(P.keo){const h=$('hinh'),toa=e=>{const r=h.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
-  h.addEventListener('pointerdown',e=>{if(!E.p||E.khoa||!G)return;const[u,w]=toa(e);let b=30;keo=-1;E.p.forEach(([x,y],i)=>{const d=Math.hypot(G.x(x)-u,G.y(y)-w);if(d<b){b=d;keo=i}});if(keo<0)return;e.preventDefault();dung();cancelAnimationFrame(raf);t=1;cur=nhin();h.setPointerCapture(e.pointerId)});
+  h.addEventListener('pointerdown',e=>{if(!E.p||E.khoa||!G)return;const[u,w]=toa(e);let b=30;keo=-1;E.p.forEach(([x,y],i)=>{const d=Math.hypot(G.x(x)-u,G.y(y)-w);if(d<b){b=d;keo=i}});tay=-1;if(s>0&&E.q)E.q.forEach(([x,y],i)=>{const d=Math.hypot(G.x(x)-u,G.y(y)-w);if(d<b){b=d;tay=i;keo=0}});if(keo<0)return;e.preventDefault();dung();cancelAnimationFrame(raf);t=1;cur=nhin();h.setPointerCapture(e.pointerId)});
   h.addEventListener('pointermove',e=>{if(keo<0)return;const[u,w]=toa(e),v=G.v,q=E.p,lam=z=>Math.round(z*20)/20;
    let x=v[0]+(u-G.L)/(G.w-G.L-G.R)*(v[1]-v[0]),y=v[2]+(G.pb-w)/(G.pb-G.T)*(v[3]-v[2]);const k=(v[1]-v[0])*.04;
-   x=Math.min(keo<q.length-1?q[keo+1][0]-k:v[1],Math.max(keo?q[keo-1][0]+k:v[0],x));y=Math.min(v[3],Math.max(v[2],y));q[keo]=[lam(x),lam(y)];tinh();bang();ve()});
+   x=Math.min(keo<q.length-1?q[keo+1][0]-k:v[1],Math.max(keo?q[keo-1][0]+k:v[0],x));y=Math.min(v[3],Math.max(v[2],y));if(tay>=0)E.q[tay][1]=lam(y);else q[keo]=[lam(x),lam(y)];tinh();bang();ve()});
   for(const n of['pointerup','pointercancel'])h.addEventListener(n,()=>{keo=-1})}
  if(P.zoom===false)$('ph').remove();
  chonvd();nhan();moi();new ResizeObserver(ve).observe($('hinh'));
