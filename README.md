@@ -8,7 +8,7 @@ Trang web: https://thephiet251.github.io/NumMethod/
 | `phi-tuyen/lap-don.html` | `vd` = 1, 2, 3, 4; `x0` |
 | `phi-tuyen/newton.html` | `vd` = 1, 2, 3; `x0` |
 | `noi-suy/lagrange.html`, `newton.html`, `runge.html`, `binh-phuong.html` | `vd` |
-| `noi-suy/spline.html` | `vd` = 1..5; `x0` là α khi `vd` = 3, 4 |
+| `noi-suy/spline.html` | `vd` = 1, 2; `x0` là α khi `vd` = 2 |
 
 Thêm `lang=en` để mở bản tiếng Anh. Ví dụ: `phi-tuyen/newton.html?vd=1&x0=2&lang=en`.
 
@@ -24,12 +24,11 @@ Mỗi trang là một tệp HTML độc lập, mở được khi không có mạ
 | `l1`, `l2`, `l3`, `l4` | Lặp đơn: cos x; ∛(x+1); 3+5/x²; x³−1 (phân kỳ) |
 | `n1`, `n2` | Newton: ln(x−1)+cos(x−1) với x₀ = 1.3; x₀ = 2 |
 | `n3`, `n4` | Newton: x³−3x+1; x²−5 |
-| `g1`, `g2`, `g3` | Lagrange: bảng (−1; 4), (1; 2), (2; 7); f(x) = 1/x; bảng 4 điểm |
-| `h1`, `h2` | Nội suy Newton, thêm từng nút: bảng 5 điểm; bảng 4 điểm |
+| `g1` | Đa thức cơ sở Lagrange (`g2`, `g3` là mã cũ, mở cùng hình) |
+| `h1`, `h2` | Newton tiến; Newton lùi |
 | `r1`, `r2` | Hiện tượng Runge: 1/(1+25x²); 1/(1+x²) |
-| `s1`, `s2` | Spline tự nhiên: 4 điểm; 3 điểm |
-| `s3`, `s4` | Spline ràng buộc: 3 điểm; 2 điểm |
-| `s5` | Lưng con vịt, 21 điểm |
+| `s1` | Nối 6 điểm bằng đường bậc 1, bậc 2, bậc 3 (`s5` là mã cũ, mở cùng hình) |
+| `s2` | Spline ràng buộc so với spline tự nhiên (`s3`, `s4` là mã cũ, mở cùng hình) |
 | `b1`, `b2` | Bình phương bé nhất: đường thẳng; so sánh đường thẳng và parabol |
 
 Ví dụ: https://thephiet251.github.io/NumMethod/n2 (thêm `?lang=en` cho bản tiếng Anh). Không đổi hay xóa mã đã in trên slide.

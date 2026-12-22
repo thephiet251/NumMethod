@@ -40,6 +40,7 @@ svg text{font-family:"STIX Two Text","Cambria Math",Cambria,Georgia,"Times New R
 .nut{cursor:grab;touch-action:none}
 .nut:hover{stroke:#1c1c1c}
 .goi{color:var(--phu)}
+.gon td{padding:0 .4rem;line-height:1.3;border-bottom-color:#eee}
 </style></head><body><div id="app"></div><script>
 const Q=new URLSearchParams(location.search);
 let lang=Q.get('lang')==='en'?'en':'vi';
@@ -125,6 +126,8 @@ function chay(P){
    let x=v[0]+(u-G.L)/(G.w-G.L-G.R)*(v[1]-v[0]),y=v[2]+(G.pb-w)/(G.pb-G.T)*(v[3]-v[2]);const k=(v[1]-v[0])*.04;
    x=Math.min(keo<q.length-1?q[keo+1][0]-k:v[1],Math.max(keo?q[keo-1][0]+k:v[0],x));y=Math.min(v[3],Math.max(v[2],y));if(tay>=0)E.q[tay][1]=lam(y);else q[keo]=[lam(x),lam(y)];tinh();bang();ve()});
   for(const n of['pointerup','pointercancel'])h.addEventListener(n,()=>{keo=-1})}
+ if(P.gon)document.querySelector('table').className='gon';
+ if(P.vd.length===1)$('ham').style.display='none';
  if(P.zoom===false)$('ph').remove();
  chonvd();nhan();moi();new ResizeObserver(ve).observe($('hinh'));
 }
@@ -149,9 +152,7 @@ const Sx=(m,x)=>gs(m.find(q=>x<=q.e)||m.at(-1),x);
 const MAU=['#c75b00','#13713a','#7a2a9c','#00798c'];
 chay({ten:['Đa thức nội suy Lagrange','Lagrange interpolation'],keo:true,zoom:false,
 vd:[
-{ten:'(−1; 4), (1; 2), (2; 7)',te:'(−1, 4), (1, 2), (2, 7)',p:[[-1,4],[1,2],[2,7]],xs:1.5,v:[-1.6,2.6,-3,8.5]},
-{ten:'f(x) = 1/x; 2; 2.5; 4',te:'f(x) = 1/x; 2, 2.5, 4',p:[[2,.5],[2.5,.4],[4,.25]],xs:3,v:[1.7,4.3,-.6,1.5],f:x=>1/x,khoa:true},
-{ten:'(0; 3), (1; 2), (2; −1), (3; 0)',te:'(0, 3), (1, 2), (2, −1), (3, 0)',p:[[0,3],[1,2],[2,-1],[3,0]],xs:1.5,v:[-.4,3.6,-3,4.5]}],
+{ten:'(−1; 4), (1; 2), (2; 7)',te:'(−1, 4), (1, 2), (2, 7)',p:[[-1,4],[1,2],[2,7]],xs:1.5,v:[-1.6,2.6,-3,8.5]}],
 tinh:E=>({max:2*E.p.length+1}),nhin:E=>E.v,
 nhip:2200,ms:(E,D,s)=>s===D.max?2600:900,
 ve(g,E,D,s,t){const p=E.p,n=p.length,cong=s===D.max,k=cong?n:Math.ceil(s/2)-1,nhan=!cong&&s>0&&s%2===0;

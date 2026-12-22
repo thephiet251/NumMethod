@@ -24,10 +24,10 @@ NGAN = {
  'c1':'phi-tuyen/chia-doi.html?vd=1','c2':'phi-tuyen/chia-doi.html?vd=2','c3':'phi-tuyen/chia-doi.html?vd=3',
  'l1':'phi-tuyen/lap-don.html?vd=1','l2':'phi-tuyen/lap-don.html?vd=2','l3':'phi-tuyen/lap-don.html?vd=3','l4':'phi-tuyen/lap-don.html?vd=4',
  'n1':'phi-tuyen/newton.html?vd=1&x0=1.3','n2':'phi-tuyen/newton.html?vd=1&x0=2','n3':'phi-tuyen/newton.html?vd=2','n4':'phi-tuyen/newton.html?vd=3',
- 'g1':'noi-suy/lagrange.html?vd=1','g2':'noi-suy/lagrange.html?vd=2','g3':'noi-suy/lagrange.html?vd=3',
+ 'g1':'noi-suy/lagrange.html?vd=1','g2':'noi-suy/lagrange.html?vd=1','g3':'noi-suy/lagrange.html?vd=1',
  'h1':'noi-suy/newton.html?vd=1','h2':'noi-suy/newton.html?vd=2',
  'r1':'noi-suy/runge.html?vd=1','r2':'noi-suy/runge.html?vd=2',
- 's1':'noi-suy/spline.html?vd=1','s2':'noi-suy/spline.html?vd=2','s3':'noi-suy/spline.html?vd=3','s4':'noi-suy/spline.html?vd=4','s5':'noi-suy/spline.html?vd=5',
+ 's1':'noi-suy/spline.html?vd=1','s2':'noi-suy/spline.html?vd=2','s3':'noi-suy/spline.html?vd=2','s4':'noi-suy/spline.html?vd=2','s5':'noi-suy/spline.html?vd=1',
  'b1':'noi-suy/binh-phuong.html?vd=1','b2':'noi-suy/binh-phuong.html?vd=2',
 }
 for ma, dich in NGAN.items():

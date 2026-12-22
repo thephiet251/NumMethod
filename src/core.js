@@ -82,6 +82,8 @@ function chay(P){
    let x=v[0]+(u-G.L)/(G.w-G.L-G.R)*(v[1]-v[0]),y=v[2]+(G.pb-w)/(G.pb-G.T)*(v[3]-v[2]);const k=(v[1]-v[0])*.04;
    x=Math.min(keo<q.length-1?q[keo+1][0]-k:v[1],Math.max(keo?q[keo-1][0]+k:v[0],x));y=Math.min(v[3],Math.max(v[2],y));if(tay>=0)E.q[tay][1]=lam(y);else q[keo]=[lam(x),lam(y)];tinh();bang();ve()});
   for(const n of['pointerup','pointercancel'])h.addEventListener(n,()=>{keo=-1})}
+ if(P.gon)document.querySelector('table').className='gon';
+ if(P.vd.length===1)$('ham').style.display='none';
  if(P.zoom===false)$('ph').remove();
  chonvd();nhan();moi();new ResizeObserver(ve).observe($('hinh'));
 }
