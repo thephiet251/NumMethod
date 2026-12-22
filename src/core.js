@@ -55,7 +55,7 @@ function chay(P){
   const k=now=>{const u=ms?Math.min(1,Math.max(0,(now-b)/ms)):1,e=u*u*(3-2*u);if(tien)t=e;else t=1;cur=to.map((z,i)=>from[i]+(z-from[i])*e);ve();if(u<1)raf=requestAnimationFrame(k)};
   if(ms)raf=requestAnimationFrame(k);else k(b)}
  function bang(){const o=P.chu(E,D,s);$('buoc').innerHTML=o.buoc;$('tb').textContent=o.tb||'';$('tb').className=o.loai||'';
-  document.querySelector('table').innerHTML='<tr>'+P.cot(E).map(c=>`<th>${c}</th>`).join('')+'</tr>'+o.hang.map((h,i)=>`<tr${i===(o.moi??o.hang.length-1)?' class="moi"':''}>`+h.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('');
+  document.querySelector('table').innerHTML='<tr>'+P.cot(E,D,s).map(c=>`<th>${c}</th>`).join('')+'</tr>'+o.hang.map((h,i)=>`<tr${i===(o.moi??o.hang.length-1)?' class="moi"':''}>`+h.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('');
   $('lui').disabled=s===0;$('toi').disabled=s>=D.max;$('gt').innerHTML=P.gt(E,x0);
   if(coX0){$('rx').value=x0;document.querySelector('#ox0 output').textContent=so(x0,2)}
   const u=new URLSearchParams();u.set('vd',vd+1);if(coX0&&E.mien)u.set('x0',+x0.toFixed(2));if(lang==='en')u.set('lang','en');try{history.replaceState(null,'','?'+u)}catch(e){}}
@@ -72,7 +72,7 @@ function chay(P){
  if($('ph'))$('ph').onclick=()=>{zoom=!zoom;$('ph').setAttribute('aria-pressed',zoom);dong(false)};
  $('nn').onclick=()=>{dung();lang=lang==='en'?'vi':'en';nhan();bang();ve()};
  $('cvd').onchange=e=>{vd=+e.target.value;chonvd();tra();x0=coX0&&E.mien?E.x0:0;cur=null;moi();e.target.blur()};
- if(coX0)$('rx').oninput=e=>{x0=+e.target.value;if(P.giu){dung();tinh();bang();cancelAnimationFrame(raf);t=1;cur=nhin();ve()}else{cur=null;moi()}};
+ if(coX0)$('rx').oninput=e=>{x0=+e.target.value;if(P.giu){dung();tinh();s=Math.min(s,D.max);bang();cancelAnimationFrame(raf);t=1;cur=nhin();ve()}else{cur=null;moi()}};
  addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const tag=e.target.tagName;if(tag==='SELECT'||(tag==='INPUT'&&e.key.startsWith('Arrow')))return;if(tag==='BUTTON'&&(e.key===' '||e.key==='Enter'))return;
   if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();dung();di(1)}else if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();dung();di(-1)}
   else if(e.key==='r')$('lai').click();else if(e.key==='z')$('ph')?.click()});

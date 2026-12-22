@@ -15,6 +15,19 @@ TRANG = [ # thư mục, tệp nguồn, tệp đích, tiêu đề, tệp dùng ch
  ('dao-ham-tich-phan','lam-tron','lam-tron','Sai số khi h nhỏ dần',[]),
  ('dao-ham-tich-phan','tich-phan','tich-phan','Tính gần đúng tích phân',['vung']),
  ('dao-ham-tich-phan','gauss','gauss','Công thức Gauss hai điểm',['vung']),
+ ('vi-phan','euler','euler','Phương pháp Euler',['them','vi-phan']),
+ ('vi-phan','on-dinh-euler','on-dinh','Bước h quá lớn',['them']),
+ ('vi-phan','heun','euler-cai-tien','Euler cải tiến',['them','vi-phan']),
+ ('vi-phan','rk4','runge-kutta','Runge–Kutta bậc bốn',['them','vi-phan']),
+ ('vi-phan','so-sanh','so-sanh','So sánh ba phương pháp',['them','vi-phan']),
+ ('vi-phan','bien','bai-toan-bien','Bài toán biên: sai phân hữu hạn',['them']),
+ ('dao-ham-rieng','nhiet','phuong-trinh-nhiet','Phương trình nhiệt làm san phẳng nhiệt độ',['them']),
+ ('dao-ham-rieng','luoi','luoi','Lưới sai phân của phương trình nhiệt',['them']),
+ ('dao-ham-rieng','on-dinh-nhiet','on-dinh','Ổn định và không ổn định',['them']),
+ ('he-phuong-trinh','lu','lu','Phân tích LU (Doolittle)',['them']),
+ ('he-phuong-trinh','chuan','chuan','Chuẩn của ma trận',['them']),
+ ('he-phuong-trinh','dieu-kien','so-dieu-kien','Số điều kiện',['them']),
+ ('he-phuong-trinh','lap-he','jacobi-gauss-seidel','Jacobi và Gauss–Seidel',['them']),
 ]
 for thu_muc, nguon, dich, td, chung in TRANG:
     (R/thu_muc).mkdir(exist_ok=True)
@@ -36,6 +49,11 @@ NGAN = {
  'd1':'dao-ham-tich-phan/dao-ham.html?vd=1','d2':'dao-ham-tich-phan/lam-tron.html?vd=1',
  't1':'dao-ham-tich-phan/tich-phan.html?vd=1','t2':'dao-ham-tich-phan/tich-phan.html?vd=2','t3':'dao-ham-tich-phan/tich-phan.html?vd=3',
  'q1':'dao-ham-tich-phan/gauss.html?vd=1',
+ 'e1':'vi-phan/euler.html?vd=1','e2':'vi-phan/on-dinh.html?vd=1','e3':'vi-phan/euler-cai-tien.html?vd=1',
+ 'k1':'vi-phan/runge-kutta.html?vd=1','k2':'vi-phan/so-sanh.html?vd=1','v1':'vi-phan/bai-toan-bien.html?vd=1',
+ 'p1':'dao-ham-rieng/phuong-trinh-nhiet.html?vd=1','p2':'dao-ham-rieng/luoi.html?vd=1','p3':'dao-ham-rieng/on-dinh.html?vd=1','p4':'dao-ham-rieng/luoi.html?vd=2','p5':'dao-ham-rieng/on-dinh.html?vd=2',
+ 'a1':'he-phuong-trinh/lu.html?vd=1','m1':'he-phuong-trinh/chuan.html?vd=1','m2':'he-phuong-trinh/so-dieu-kien.html?vd=2',
+ 'j1':'he-phuong-trinh/jacobi-gauss-seidel.html?vd=1','j2':'he-phuong-trinh/jacobi-gauss-seidel.html?vd=2','j3':'he-phuong-trinh/jacobi-gauss-seidel.html?vd=3',
 }
 for ma, dich in NGAN.items():
     (R/ma).mkdir(exist_ok=True)

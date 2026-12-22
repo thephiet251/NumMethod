@@ -33,5 +33,14 @@ Mỗi trang là một tệp HTML độc lập, mở được khi không có mạ
 | `d1`, `d2` | Đạo hàm: tiến, lùi, hướng tâm; sai số khi h nhỏ dần |
 | `t1`, `t2`, `t3` | Tích phân: hình thang; Simpson; điểm giữa |
 | `q1` | Gauss hai điểm |
+| `e1`, `e2`, `e3` | Euler; bước h quá lớn; Euler cải tiến |
+| `k1`, `k2` | Runge–Kutta bậc bốn; so sánh ba phương pháp |
+| `v1` | Bài toán biên bằng sai phân hữu hạn |
+| `p1` | Ý nghĩa của phương trình nhiệt |
+| `p2`, `p4` | Lưới sai phân: sơ đồ hiện; sơ đồ ẩn |
+| `p3`, `p5` | Ổn định theo λ: sơ đồ hiện; sơ đồ ẩn |
+| `a1` | Phân tích LU (Doolittle) |
+| `m1`, `m2` | Chuẩn ma trận; số điều kiện |
+| `j1`, `j2`, `j3` | Jacobi; Gauss–Seidel; Jacobi phân kỳ khi đổi chỗ hai phương trình |
 
 Ví dụ: https://thephiet251.github.io/NumMethod/n2 (thêm `?lang=en` cho bản tiếng Anh). Không đổi hay xóa mã đã in trên slide.
