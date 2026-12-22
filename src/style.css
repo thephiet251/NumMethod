@@ -1,0 +1,36 @@
+:root{--do:#a30000;--xanh:#1540c4;--cam:#c75b00;--luc:#13713a;--chu:#1c1c1c;--phu:#555;--vien:#d9d9d9;--nen:#fff;--nhat:#f4f4f4;color-scheme:light;font-size:clamp(16px,1.3vw,26px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--nen);color:var(--chu);font-family:"Helvetica Neue",Arial,"Segoe UI",sans-serif;line-height:1.4}
+i,.m{font-family:"STIX Two Text","Cambria Math",Cambria,Georgia,"Times New Roman",serif}
+.m{font-size:1.1em}
+header{background:var(--do);color:#fff;display:flex;align-items:center;gap:1rem;padding:.45rem 16px}
+header h1{font-size:1.25rem;margin:0;font-weight:600;flex:1}
+header a{color:#fff}
+header button{background:none;border:1px solid #ffffff99;color:#fff}
+button,select{font:inherit;color:inherit;border:1px solid #9a9a9a;border-radius:4px;background:#fff;padding:.3rem .8rem;min-height:2.2rem;cursor:pointer}
+button:hover:not(:disabled){border-color:var(--do)}
+button:disabled{opacity:.4;cursor:default}
+button[aria-pressed=true]{background:#fbe9e9;border-color:var(--do)}
+button.chinh{background:var(--do);border-color:var(--do);color:#fff;font-weight:600}
+:focus-visible{outline:3px solid #5b8cff;outline-offset:2px}
+#app{display:flex;flex-direction:column;min-height:100vh;height:100vh}
+main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(19rem,1fr)}
+#hinh{position:relative;min-width:0;min-height:0;overflow:hidden}
+#hinh svg{position:absolute;inset:0;display:block}
+aside{border-left:1px solid var(--vien);padding:.8rem 16px;overflow:auto}
+aside p{margin:.35rem 0}
+#ham{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+#ham select{max-width:100%}
+#buoc{background:var(--nhat);padding:.6rem .8rem;margin:.7rem 0;min-height:5.6rem}
+#tb{font-weight:600}
+#tb.xau{color:var(--do)}#tb.tot{color:var(--luc)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:.18rem .4rem;text-align:right;border-bottom:1px solid var(--vien);white-space:nowrap}
+th{font-weight:600;border-bottom:2px solid var(--chu)}
+tr.moi td{background:#fbe9e9}
+#dk{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;padding:.6rem 16px;border-top:1px solid var(--vien)}
+#ox0{display:flex;align-items:center;gap:.6rem;flex:1;min-width:15rem}
+#ox0 input{flex:1;accent-color:var(--do);min-width:6rem;height:2rem}
+#ox0 output{min-width:3.6em;font-variant-numeric:tabular-nums}
+svg text{font-family:"STIX Two Text","Cambria Math",Cambria,Georgia,"Times New Roman",serif}
+@media(max-width:800px){#app{height:auto}main{display:block}#hinh{height:58vh}aside{border-left:0;border-top:1px solid var(--vien)}#dk{position:sticky;bottom:0;background:#fff}header{flex-wrap:wrap;gap:.5rem}header h1{flex-basis:100%}}

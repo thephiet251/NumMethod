@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hình động môn Phương pháp tính</title><style>/*CSS*/
+.ml{max-width:46rem;margin:0 auto;padding:1.5rem 16px}.ml h2{font-size:1.2rem;color:var(--do);margin:1rem 0 .3rem}.ml ul{list-style:none;padding:0;margin:0}.ml li{border-bottom:1px solid var(--vien);padding:.7rem 0}.ml a{color:var(--xanh);font-weight:600}.ml span{display:block;color:var(--phu)}</style></head><body>
+<header><h1></h1><button id="nn"></button></header><div class="ml"></div><script>
+let en=new URLSearchParams(location.search).get('lang')==='en';
+const M=[['chia-doi','Phương pháp chia đôi','Bisection method','Khoảng chứa nghiệm thu hẹp một nửa sau mỗi bước.','The interval containing the root halves at each step.'],['lap-don','Phương pháp lặp đơn','Fixed-point iteration','Hội tụ xoắn ốc, hội tụ bậc thang và trường hợp phân kỳ.','Spiral and staircase convergence, and a divergent case.'],['newton','Phương pháp Newton','Newton’s method','Tiếp tuyến từng bước; ảnh hưởng của việc chọn điểm đầu.','Tangents step by step; how the starting point matters.']];
+function v(){document.documentElement.lang=en?'en':'vi';const t=en?'Numerical Methods: animated figures':'Hình động môn Phương pháp tính';document.title=t;document.querySelector('h1').textContent=t;document.getElementById('nn').textContent=en?'Tiếng Việt':'English';
+document.querySelector('.ml').innerHTML='<h2>'+(en?'Nonlinear equations':'Phương trình phi tuyến')+'</h2><ul>'+M.map(m=>`<li><a href="phi-tuyen/${m[0]}.html${en?'?lang=en':''}">${en?m[2]:m[1]}</a><span>${en?m[4]:m[3]}</span></li>`).join('')+'</ul>'}
+document.getElementById('nn').onclick=()=>{en=!en;v()};v();</script></body></html>
