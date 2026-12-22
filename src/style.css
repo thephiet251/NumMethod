@@ -35,3 +35,6 @@ tr.moi td{background:#fbe9e9}
 #ox0 output{min-width:3.6em;font-variant-numeric:tabular-nums}
 svg text{font-family:"STIX Two Text","Cambria Math",Cambria,Georgia,"Times New Roman",serif}
 @media(max-width:800px){#app{height:auto}main{display:block}#hinh{height:58vh}aside{border-left:0;border-top:1px solid var(--vien)}#dk{position:sticky;bottom:0;background:#fff}header{flex-wrap:wrap;gap:.5rem}header h1{flex-basis:100%}}
+.nut{cursor:grab;touch-action:none}
+.nut:hover{stroke:#1c1c1c}
+.goi{color:var(--phu)}
