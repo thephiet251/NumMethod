@@ -43,10 +43,10 @@ function chay(P){
  const q0=Q.get('x0');x0=coX0?(q0!==null&&isFinite(+q0)&&q0!==''?kep(+q0):E.x0):0;
  $('app').innerHTML=`<header><h1></h1><a href="../index.html" id="ve"></a><button id="nn"></button></header>
  <main><div id="hinh"></div><aside><div id="ham"><label for="cvd"></label><select id="cvd"></select></div><div id="gt"></div><div id="buoc" aria-live="polite"></div><p id="tb" role="status"></p><table></table></aside></main>
- <div id="dk"><button id="lui"></button><button id="toi" class="chinh"></button><button id="tu"></button><button id="lai"></button><button id="ph" aria-pressed="false"></button>${coX0?'<div id="ox0"><label for="rx"><span class="m">'+X(0)+'</span></label><input id="rx" type="range"><output></output></div>':''}</div>`;
+ <div id="dk"><button id="tu" class="chinh"></button><button id="lui"></button><button id="toi"></button><button id="lai"></button><button id="ph" aria-pressed="false"></button>${coX0?'<div id="ox0"><label for="rx"><span class="m">'+X(0)+'</span></label><input id="rx" type="range"><output></output></div>':''}</div>`;
  const tinh=()=>{D=P.tinh(E,x0)};
  const nhin=()=>P.nhin(E,D,s,zoom);
- const dung=()=>{clearInterval(play);play=0;$('tu').textContent=T('Tự chạy','Play')};
+ const dung=()=>{clearInterval(play);play=0;$('tu').textContent=T('▶ Tự chạy','▶ Play')};
  function ve(){const r=$('hinh').getBoundingClientRect();if(r.width<50||r.height<50)return;
   const g=new Ve(r.width,r.height,cur,P.duoi?r.height*P.duoi:0);g.truc();P.ve(g,E,D,s,t);$('hinh').innerHTML=g.xong(document.title)}
  function dong(tien){cancelAnimationFrame(raf);const to=nhin();from=cur||to;t=tien?0:1;const b=performance.now(),ms=matchMedia('(prefers-reduced-motion: reduce)').matches||!cur?0:tien?650:350;
@@ -64,9 +64,9 @@ function chay(P){
   $('ve').textContent=T('Mục lục','Contents');$('ve').href='../index.html'+(lang==='en'?'?lang=en':'');$('nn').textContent=lang==='en'?'Tiếng Việt':'English';
   document.querySelector('#ham label').textContent=T('Ví dụ','Example');
   $('cvd').innerHTML=P.vd.map((e,i)=>`<option value="${i}"${i===vd?' selected':''}>${e.ten}</option>`).join('');
-  $('lui').textContent=T('◀ Lùi','◀ Back');$('toi').textContent=T('Tiếp ▶','Next ▶');$('tu').textContent=T('Tự chạy','Play');$('lai').textContent=T('Làm lại','Reset');$('ph').textContent=T('Phóng to','Zoom in')}
+  $('lui').textContent=T('← Lùi','← Back');$('toi').textContent=T('Tiếp →','Next →');$('tu').textContent=T('▶ Tự chạy','▶ Play');$('lai').textContent=T('Làm lại','Reset');$('ph').textContent=T('Phóng to','Zoom in')}
  $('toi').onclick=()=>{dung();di(1)};$('lui').onclick=()=>{dung();di(-1)};$('lai').onclick=moi;
- $('tu').onclick=()=>{if(play){dung();return}if(s>=D.max){s=0;bang();dong(false)}$('tu').textContent=T('Dừng','Pause');play=setInterval(()=>di(1),1300)};
+ $('tu').onclick=()=>{if(play){dung();return}if(s>=D.max){s=0;bang();dong(false)}$('tu').textContent=T('❚❚ Dừng','❚❚ Pause');play=setInterval(()=>di(1),1300);di(1)};
  $('ph').onclick=()=>{zoom=!zoom;$('ph').setAttribute('aria-pressed',zoom);dong(false)};
  $('nn').onclick=()=>{dung();lang=lang==='en'?'vi':'en';nhan();bang();ve()};
  $('cvd').onchange=e=>{vd=+e.target.value;chonvd();x0=coX0?E.x0:0;cur=null;moi();e.target.blur()};
